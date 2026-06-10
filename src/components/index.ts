@@ -1,0 +1,9 @@
+export { Header } from './Header';
+export { HeroSection } from './HeroSection';
+export { FeaturedToursSection } from './FeaturedToursSection';
+export { WhyUsSection } from './WhyUsSection';
+export { TourCategoriesSection } from './TourCategoriesSection';
+export { BookingProcessSection } from './BookingProcessSection';
+export { ContactSection } from './ContactSection';
+export { Footer } from './Footer';
+export { FloatingWhatsApp } from './FloatingWhatsApp';
